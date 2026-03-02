@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+#22223b
+#4a4e69
+#9a8c98
+#c9ada7
+#f2e9e4
+*/
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #1d1e1f;
+  width: 5px;
+  transition: all 0.3s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #868688;
+}
+
+::-webkit-scrollbar-track{
+  background-color: #343435;
+}
+

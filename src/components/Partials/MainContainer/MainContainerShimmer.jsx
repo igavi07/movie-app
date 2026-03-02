@@ -1,0 +1,31 @@
+import React from "react";
+
+const MainContainerShimmer = () => {
+  return (
+    <div className="animate-pulse w-5/6 flex-1 p-8 bg-gray-900">
+      {/* Search Bar Shimmer */}
+      <div className="h-10 bg-gray-700 rounded w-1/3 mb-6"></div>
+
+      {/* Hero Section Shimmer */}
+      <div className="h-64 bg-gray-800 rounded mb-6"></div>
+      <div className="h-6 bg-gray-700 rounded w-1/4 mb-4"></div>
+      <div className="h-4 bg-gray-700 rounded w-1/2 mb-4"></div>
+      <div className="h-4 bg-gray-700 rounded w-1/3 mb-6"></div>
+
+      {/* Trending Section Shimmer */}
+      <div className="h-6 bg-gray-700 rounded w-1/4 mb-4"></div>
+      <div className="flex gap-6 overflow-x-auto">
+        {Array(5)
+          .fill("")
+          .map((_, index) => (
+            <div key={index} className="flex-shrink-0 w-60">
+              <div className="h-40 bg-gray-800 rounded mb-4"></div>
+              <div className="h-6 bg-gray-700 rounded w-3/4"></div>
+            </div>
+          ))}
+      </div>
+    </div>
+  );
+};
+
+export default MainContainerShimmer;
